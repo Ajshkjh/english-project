@@ -1,4 +1,4 @@
-import { randomizeQuestions } from "@/ai/flows/randomize-questions";
+import { randomizeQuestions } from "@/lib/utils";
 import { QuizClient } from "@/components/QuizClient";
 import { BrainCircuit } from 'lucide-react';
 

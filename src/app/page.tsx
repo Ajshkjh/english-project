@@ -3,64 +3,64 @@ import { QuizClient } from "@/components/QuizClient";
 
 const QNA_DATA = [
   {
-    question: "What are the elders in Goa nostalgic about?",
-    answer: "The good old Portuguese days and their famous loaves of bread.",
+    question: "Who is the author of the prose ‘A Baker from Goa’?",
+    answer: "Lucio Rodrigues.",
   },
   {
-    question: "What is the traditional Goan baker called?",
-    answer: "Pader.",
+    question: "What are the bakers of Goa known as?",
+    answer: "Paders.",
   },
   {
-    question: "Why did children run to meet the baker in Goa?",
-    answer: "For the bread-bangles, not the loaves.",
+    question: "What is the lesson ‘A Baker from Goa’ about?",
+    answer: "The tradition of bread-making in Goa.",
+  },
+  {
+    question: "Which country is Coorg located in?",
+    answer: "India.",
   },
   {
     question: "What is Coorg famous for?",
-    answer: "Evergreen rainforests, spices, and coffee plantations.",
+    answer: "Coffee plantations and its brave warriors.",
   },
   {
-    question: "Which Indian Army regiment is highly decorated and associated with Coorg?",
-    answer: "The Coorg Regiment.",
-  },
-  {
-    question: "What unique privilege do Kodavus (people of Coorg) have in India?",
-    answer: "Permitted to carry firearms without a licence.",
+    question: "Which is the smallest district of Karnataka?",
+    answer: "Coorg.",
   },
   {
     question: "What is the main crop of Coorg?",
     answer: "Coffee.",
   },
   {
-    question: "What is the name of the river that obtains its water from the hills and forests of Coorg?",
-    answer: "Kaveri.",
+    question: "What is Assam best known for?",
+    answer: "Tea plantations.",
   },
   {
-    question: "How many cups of tea are drunk every day throughout the world?",
-    answer: "Over eighty crore cups.",
+    question: "Who are Pranjol and Rajvir?",
+    answer: "Classmates in a school in Delhi.",
   },
   {
-    question: "Where was tea first drunk, according to Rajvir?",
-    answer: "China, as far back as 2700 B.C.",
+    question: "Where were Pranjol and Rajvir going?",
+    answer: "Assam.",
   },
   {
-    question: "What is the Indian legend about the origin of tea?",
-    answer: "Bodhidharma cut off his eyelids, and ten tea plants grew from them, banishing sleep when consumed.",
+    question: "What were the groups of tea-pluckers wearing?",
+    answer: "Plastic aprons.",
   },
   {
-    question: "When did tea come to Europe?",
-    answer: "Only in the sixteenth century.",
+    question: "Where was tea first drunk?",
+    answer: "China.",
   },
   {
-    question: "What is the \"second-flush\" or sprouting period for tea, and what does it yield?",
-    answer: "May to July, yielding the best tea.",
+    question: "What is the duration of the second flush or sprouting period?",
+    answer: "May to July.",
   },
   {
-    question: "What is the traditional dress of the Goan baker called?",
+    question: "What is the traditional dress of the bakers known as?",
     answer: "Kabai.",
   },
   {
-    question: "What does a \"jackfruit-like physical appearance\" signify in the context of Goan bakers?",
-    answer: "It signifies a plump, happy, and prosperous physique, indicating a profitable profession.",
+    question: "What is the physical appearance of the bakers compared to?",
+    answer: "A jackfruit.",
   },
 ];
 
@@ -69,7 +69,7 @@ export default function Home() {
     <main className="flex min-h-screen flex-col items-center justify-center p-4 sm:p-8 md:p-12 bg-background text-foreground">
       <div className="w-full max-w-4xl flex flex-col items-center gap-6">
         <div className="text-center">
-          <h1 className="text-4xl md:text-6xl font-headline font-bold text-accent">Quiz Time: Glimpses of India</h1>
+          <h1 className="text-4xl md:text-6xl font-headline font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 via-orange-500 to-red-600">Quiz Time: Glimpses of India</h1>
           <p className="mt-2 md:mt-4 text-lg md:text-xl text-foreground/80">
             Test Your Knowledge!
           </p>

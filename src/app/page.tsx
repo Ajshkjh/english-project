@@ -1,6 +1,5 @@
 import { randomizeQuestions } from "@/lib/utils";
 import { QuizClient } from "@/components/QuizClient";
-import { BrainCircuit } from 'lucide-react';
 
 const QNA_DATA = [
   {
@@ -24,29 +23,19 @@ const QNA_DATA = [
     answer: "The Taj Mahal, an ivory-white marble mausoleum on the south bank of the Yamuna river, was commissioned in 1632 by the Mughal emperor Shah Jahan to house the tomb of his favourite wife, Mumtaz Mahal.",
   },
   {
-    question: "What is India's national flower?",
-    answer: "The Lotus is the national flower of India. It represents purity, beauty, and non-attachment.",
-  },
-  {
     question: "Which festival is known as the 'Festival of Lights'?",
     answer: "Diwali, one of the most significant festivals in India, is celebrated across the country and is known as the 'Festival of Lights'.",
   }
 ];
 
-export default async function Home() {
+export default function Home() {
   const questionsOnly = QNA_DATA.map(item => item.question);
   
-  let randomizedQuestions: string[];
-  try {
-    randomizedQuestions = await randomizeQuestions(questionsOnly);
-  } catch (error) {
-    console.error("Failed to randomize questions, using original order:", error);
-    randomizedQuestions = questionsOnly;
-  }
+  const randomizedQuestions = randomizeQuestions(questionsOnly);
   
   const randomizedQnA = randomizedQuestions.map(q => {
     const originalItem = QNA_DATA.find(item => item.question === q);
-    return originalItem || { question: "Error", answer: "Could not find answer." };
+    return originalItem!;
   });
 
   return (
@@ -60,11 +49,6 @@ export default async function Home() {
         </div>
         
         <QuizClient items={randomizedQnA} />
-
-        <p className="mt-8 text-sm text-muted-foreground flex items-center gap-2">
-          <BrainCircuit className="w-4 h-4 text-accent" />
-          <span>Question order is randomized on each visit.</span>
-        </p>
       </div>
     </main>
   );

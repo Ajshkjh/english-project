@@ -67,7 +67,7 @@ const QNA_DATA = [
 export default function Home() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center p-4 sm:p-8 md:p-12 bg-background text-foreground">
-      <div className="w-full max-w-4xl flex flex-col items-center gap-6">
+      <div className="w-full max-w-4xl flex flex-col items-center gap-6 flex-1 justify-center">
         <div className="text-center">
           <h1 className="text-4xl md:text-6xl font-headline font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 via-orange-500 to-red-600">Quiz Time: Glimpses of India</h1>
           <p className="mt-2 md:mt-4 text-lg md:text-xl text-foreground/80">
@@ -77,6 +77,9 @@ export default function Home() {
         
         <QuizClient items={QNA_DATA} />
       </div>
+      <footer className="w-full text-center p-4">
+        <p className="text-sm text-foreground/60">Made by Ansh Maurya</p>
+      </footer>
     </main>
   );
 }

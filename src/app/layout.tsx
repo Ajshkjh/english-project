@@ -2,8 +2,8 @@ import type {Metadata} from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'India Quiz',
-  description: 'A quiz about India with randomly ordered questions.',
+  title: 'Quiz Time: Glimpses of India',
+  description: 'A quiz about India.',
 };
 
 export default function RootLayout({

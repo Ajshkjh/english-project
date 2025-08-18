@@ -26,10 +26,10 @@ export function QuizClient({ items }: QuizClientProps) {
       {items.map((item, index) => (
         <AccordionItem value={`item-${index}`} key={index}>
           <AccordionTrigger className="text-left font-headline text-lg hover:text-accent hover:no-underline">
-            {item.question}
+            {index + 1}. {item.question}
           </AccordionTrigger>
           <AccordionContent className="text-base text-foreground/80">
-            {item.answer}
+            Answer: {item.answer}
           </AccordionContent>
         </AccordionItem>
       ))}
